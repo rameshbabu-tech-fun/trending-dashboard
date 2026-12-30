@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Trending dashboard</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav id="cats" aria-label="Categories"></nav>
+<main>
+  <header>
+    <div class="top">
+      <h1 id="title">Trending now</h1>
+      <form id="find"><input id="topic" type="search" maxlength="80" placeholder="Try any topic" aria-label="Any topic"><button>Go</button></form>
+    </div>
+    <div id="subs" role="group" aria-label="Sub-categories"></div>
+  </header>
+  <div class="bar"><span id="status" role="status"></span><button id="refresh">Refresh</button></div>
+  <div id="view"></div>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

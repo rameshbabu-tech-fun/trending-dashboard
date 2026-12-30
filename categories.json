@@ -1,0 +1,54 @@
+[
+ {"id":"news","name":"News","topic":"TOP","subs":[
+  {"id":"us","name":"US","topic":"NATION"},
+  {"id":"world","name":"World","topic":"WORLD"},
+  {"id":"politics","name":"Politics","query":"US politics"},
+  {"id":"india","name":"India","query":"India"},
+  {"id":"charlotte","name":"Charlotte","query":"Charlotte NC"},
+  {"id":"weather","name":"Weather","query":"weather forecast storm"}]},
+ {"id":"sports","name":"Sports","topic":"SPORTS","subs":[
+  {"id":"tennis","name":"Tennis","query":"tennis (ATP OR WTA OR \"Grand Slam\" OR \"Australian Open\")"},
+  {"id":"soccer","name":"Soccer","query":"soccer"},
+  {"id":"cricket","name":"Cricket","query":"cricket match"},
+  {"id":"football","name":"Football","query":"NFL"},
+  {"id":"basketball","name":"Basketball","query":"NBA"},
+  {"id":"baseball","name":"Baseball","query":"MLB baseball"},
+  {"id":"formula-1","name":"Formula 1","query":"\"Formula 1\""}]},
+ {"id":"entertainment","name":"Entertainment","topic":"ENTERTAINMENT","subs":[
+  {"id":"movies","name":"Movies","query":"movies box office"},
+  {"id":"tv","name":"TV and streaming","query":"streaming series"},
+  {"id":"music","name":"Music","query":"music album"},
+  {"id":"tamil-cinema","name":"Tamil cinema","query":"Tamil cinema"},
+  {"id":"games","name":"Video games","query":"video games"},
+  {"id":"celebrity","name":"Celebrity","query":"celebrity"}]},
+ {"id":"education","name":"Education","query":"education","subs":[
+  {"id":"schools","name":"Schools","query":"K-12 schools"},
+  {"id":"college","name":"College","query":"college admissions university"},
+  {"id":"scholarships","name":"Scholarships","query":"scholarships students"},
+  {"id":"online-learning","name":"Online learning","query":"\"online courses\" OR \"online learning\" OR Coursera","days":7},
+  {"id":"stem","name":"STEM","query":"\"STEM education\" OR \"STEM students\" OR robotics students","days":7}]},
+ {"id":"technology","name":"Technology","topic":"TECHNOLOGY","subs":[
+  {"id":"ai","name":"AI","query":"artificial intelligence","hn":"AI"},
+  {"id":"programming","name":"Programming","query":"software developers programming","hn":"programming"},
+  {"id":"java","name":"Java and Spring","query":"\"Spring Boot\" OR \"Spring Framework\" OR OpenJDK OR \"Java developers\"","days":30,"hn":"java"},
+  {"id":"gadgets","name":"Gadgets","query":"smartphone laptop gadgets"},
+  {"id":"security","name":"Cybersecurity","query":"cybersecurity","hn":"security"},
+  {"id":"startups","name":"Startups","query":"tech startups funding","hn":"startup"}]},
+ {"id":"business","name":"Business","topic":"BUSINESS","subs":[
+  {"id":"stocks","name":"Stocks","query":"stock market"},
+  {"id":"economy","name":"Economy","query":"US economy inflation"},
+  {"id":"personal-finance","name":"Personal finance","query":"personal finance savings"},
+  {"id":"real-estate","name":"Real estate","query":"housing market mortgage"},
+  {"id":"jobs","name":"Jobs","query":"job market hiring layoffs"},
+  {"id":"crypto","name":"Crypto","query":"bitcoin crypto"}]},
+ {"id":"health","name":"Health","topic":"HEALTH","subs":[
+  {"id":"fitness","name":"Fitness","query":"fitness exercise"},
+  {"id":"nutrition","name":"Nutrition","query":"nutrition diet"},
+  {"id":"medicine","name":"Medicine","query":"medical research treatment"},
+  {"id":"mental-health","name":"Mental health","query":"mental health"}]},
+ {"id":"science","name":"Science","topic":"SCIENCE","subs":[
+  {"id":"space","name":"Space","query":"NASA space"},
+  {"id":"climate","name":"Climate","query":"climate change"},
+  {"id":"animals","name":"Animals","query":"wildlife animals"},
+  {"id":"physics","name":"Physics","query":"physics discovery","days":7}]}
+]
